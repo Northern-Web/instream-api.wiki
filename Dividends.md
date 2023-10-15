@@ -10,14 +10,16 @@
 |`x-access-token`| [Bearer](https://github.com/Northern-Web/instream-api/wiki/Authentication) ...|
 
 ### Optional Query Params
-|**Param** | **Type**  |**Description**                  |
-|----------|-----------|---------------------------------|
-|`ticker`  |String     |Filter by stock ticker           |
-|`currency`|String     |Filter by currency               |
-|`year`    |Int        |Filter by year                   |
-|`limit`   |Int        |Limit amount of response objects |
-|`orderBy` |String     |Order by property. See [Dividend object](#) for object properties. |
-|`order`   |String     |Leave out for default (ascending) order. Enter keyword `desc` to override descending |
+|**Param**    | **Type**  |**Description**                  |
+|-------------|-----------|---------------------------------|
+|`ticker`     |String     |Filter by stock ticker           |
+|`currency`   |String     |Filter by currency               |
+|`year`       |Int        |Filter by year                   |
+|`paymentType`|String     |Filter by payment type. Accepts `Utbytte` and  `Tilbakebetaling`|
+|`isTaxExempt`|Boolean    |Filter by tax exemption. Accepts `true` or  `false`|
+|`limit`      |Int        |Limit amount of response objects |
+|`orderBy`    |String     |Order by property. See [Dividend object](#) for object properties. |
+|`order`      |String     |Leave out for default (ascending) order. Enter keyword `desc` to override descending |
 
 ## Response
 ```json
